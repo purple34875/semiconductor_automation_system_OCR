@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+paddlepaddle==3.2.2
+paddleocr==3.3.2
+opencv-python
+Pillow
+numpy
+pydantic>=2.0
+PyMySQL

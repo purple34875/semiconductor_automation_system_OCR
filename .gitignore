@@ -1,0 +1,12 @@
+.venv/
+.env
+.env.local
+application-secrets.yml
+__pycache__/
+*.pyc
+uploads/
+logs/
+PaddleOCR/models/
+PaddleOCR/local_model_manifest.json
+debug_tools/input_images/
+debug_tools/output_images/
